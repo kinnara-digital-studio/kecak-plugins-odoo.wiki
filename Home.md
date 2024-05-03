@@ -4,7 +4,7 @@ This plugin contains:
 * [[Odoo DataList Binder|Home#Odoo DataList Binder]]
 * [[Odoo DataList Filter|Home#Odoo DataList Filter]]
 * [[Odoo Form Load Binder|Home#Odoo Form Load Binder]]
-* [[Odoo Hash Variable|Home#Odoo Hash Variable]]
+* [[Odoo Hash Variable|Home#Odoo Read Hash Variable]]
 
 ## Odoo DataList Binder
 
