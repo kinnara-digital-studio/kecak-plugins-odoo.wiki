@@ -37,11 +37,16 @@ Datalist Filter
 
 ### Overview
 
-TBD
+Filter DataList using library from [DataList Filter](https://github.com/kinnara-digital-studio/kecak-plugins-datalist-filter/tree/master).
+
+![Odoo DataList Filter](https://github.com/kinnara-digital-studio/kecak-plugins-odoo/assets/163494849/87aae38d-5d6a-4fcf-9240-20cbfcb98e31)
 
 ### Plugin Properties
 
-TBD
+* _Filtered Using_ - Filter the datalist using the given options
+     * _Text Field_ - FIlter the datalist using text field
+     * _Multiple Select_ - FIlter the datalist using select box
+     * _Date Time_ - FIlter the datalist using date time start and date time end
 
 ## Odoo Form Load Binder
 
@@ -111,11 +116,18 @@ Form Options Binder
 
 ### Overview
 
-TBD
+![Odoo Options Binder](https://github.com/kinnara-digital-studio/kecak-plugins-odoo/assets/163494849/b11a65d6-3950-4f60-baf0-deac4eebbdfb)
 
 ### Plugin Properties
 
-TBD
+* _Base URL_ - Host URL
+* _Database_ - Database name
+* _User_ - Authorized user
+* _API Key_ - API Key
+* _Model_ - Table name from database
+
+![Odoo Options Binder Properties](https://github.com/kinnara-digital-studio/kecak-plugins-odoo/assets/163494849/17bd0422-9086-488c-97d8-55a7388e69e3)
+
 
 ## Odoo RPC Tool
 
